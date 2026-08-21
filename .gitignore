@@ -1,0 +1,29 @@
+# Archivos de datos locales
+*.csv
+*.xlsx
+*.json
+*.sqlite3
+
+# Archivos de configuración y variables de entorno
+.env
+config.ini
+secrets.py
+*.pem
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+#Sistema 
+.DS_Store
+Thumbs.db
