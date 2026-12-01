@@ -14,14 +14,14 @@
 ## 3. Diseño del frontal
 La aplicación está implementada usando **Plotly Dash**, priorizando una estética limpia, profesional y con un código de colores consistente para toda la plataforma (azul corporativo, blanco y grises para máxima legibilidad).
 
-![Pantalla de Inicio](docs/imagenes/dash_inicio.png)
+![Pantalla de Comparador](/docs/imagenes/dash_inicio.png)
 *Fig 1. Dashboard principal con KPIs del modelo (Top-3 96.1%) y navegación.*
 
-![Pantalla de Ficha](docs/imagenes/dash_ficha.png)
+![Pantalla de Comparador](/docs/imagenes/dash_ficha.png)
 *Fig 2. Ficha del jugador con radar de percentiles, valor de mercado, Top-3 roles y similares.*
 
-![Pantalla de Comparador](docs/imagenes/dash_comparador1.png)
-![Pantalla de Comparador](docs/imagenes/dash_comparador2.png)
+![Pantalla de Comparador](/docs/imagenes/dash_comparador1.png)
+![Pantalla de Comparador](/docs/imagenes/dash_comparador2.png)
 *Fig 3. Comparador 1v1 con radares superpuestos, barras de ventaja y tabla detallada.*
 
 ## 4. Experiencia de usuario (UX)
